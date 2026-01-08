@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+  <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <header>
+    <div class="container header__container">
+      <div class="header__mob-menu">
+        <div class="header__mob-menu__close">
+          <div class="close-line"></div>
+          <div class="close-line"></div>
+        </div>
+        <ul class="header__mob-list" role="list">
+          <li><a href="/catalog.html">catalog</a></li>
+          <li><a href="/blog.html">blog</a></li>
+          <li><a href="/about.html">about</a></li>
+        </ul>
+      </div>
+
+      <div class="burger">
+        <div class="burger__line"></div>
+        <div class="burger__line"></div>
+        <div class="burger__line"></div>
+      </div>
+
+      <div class="header__nav">
+        <a href="index.html"><img class="header__logo" src="/img/logo.png" alt="logo"></a>
+        <ul class="header__nav-list" role="list">
+          <li class="header__nave-list-item"><a href="/catalog.html">catalog</a></li>
+          <li class="header__nave-list-item"><a href="/blog.html">blog</a></li>
+          <li class="header__nave-list-item"><a href="/about.html">about</a></li>
+        </ul>
+      </div>
+    
+      <ul role="list" class="header__icons">
+        <li><a href="#" class="icon-search"></a></li>
+        <li><a href="#" class="icon-shopping-bag"></a></li>
+      </ul>
+    </div>
+	</header>
+
+  <main>    
+    <div class="container">
+      <section class="begin">
+        <h1 class="h2-like">where it all began</h1>
+        <article class="begin__story">
+          <img src="/img/about/crafts.jpg" alt="people are crafting ceramic" class="begin__story-img">
+          <div class="begin__story-text">
+            <p>
+              Our small pottery workshop began as a simple passion project, rooted in a love for handmade artistry and traditional craftsmanship. What started with a single wheel and a few lumps of clay has grown into a cozy creative space where ideas take shape and stories are told through every piece. Inspired by timeless techniques and the beauty of natural materials, we’ve built a place where both beginners and experienced artists can come together, share their skills, and celebrate the art of pottery. Each creation reflects our journey—shaped by hand, fired with care, and made to be cherished.
+            </p>
+            <p>
+              Over the years, our workshop has become more than just a place to create—it’s a community. Friends, families, and curious visitors gather here to learn, connect, and experience the joy of working with clay. From intimate masterclasses to collaborative projects, we believe in the power of handmade art to bring people together and spark creativity in unexpected ways.
+            </p>
+            <p>
+              Every piece that leaves our studio carries a bit of our story, blending tradition with personal expression. Whether it’s a simple cup or an intricate vase, our ceramics are crafted to be both beautiful and functional, adding warmth and authenticity to any space.
+            </p>
+          </div>
+        </article>
+      </section>
+
+    	<section class="git">
+				<h2 class="git__header">get in touch</h2>
+				<div class="container git__container">
+					<img class="git__img" src="./img/form/tea.jpg" alt="tea">
+					<form class="git__form" action="#">
+						<fieldset class="git__fieldset">
+							<div class="git__input-block">
+								<label class="git__label" for="name">Name</label>
+								<input class="git__input" type="text" id="name" name="name" placeholder="Name" required>
+							</div>
+							<div class="git__input-block">
+								<label class="git__label" for="email">Email</label>
+								<input class="git__input" type="email" id="email" placeholder="Email" required>
+							</div>
+						</fieldset>
+
+						<label class="git__label" for="question">Your question</label>
+						<textarea id="question" name="question" placeholder="Question" required></textarea>
+            <div class="error-message"></div>
+					
+						<label class="git__checkbox-label" for="checkbox">
+							<input class="git__checkbox-input" type="checkbox" id="checkbox" required>
+							<p>I agree with the <a href="#" class="git__terms-txt">terms</a></p>
+						</label>
+            <div class="checkbox-error-message"></div>
+
+						<button type="submit" class="git__submit">send request</button>
+					</form>
+					<img src="./img/form/vase.png" alt="vase" class="git__vase-img">										
+				</div>
+			</section>
+
+      <section class="find-us">
+        <h2 class="h2-like">Find us</h2>
+        <div class="find-us__map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3669.1107891379033!2d-73.95171882397341!3d40.72961057139098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2593c58f8777d%3A0xe2215ac687bd7249!2sCLAY%20SPACE%20Ceramic%20Center!5e1!3m2!1suk!2sua!4v1767683587513!5m2!1suk!2sua" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section>
+    </div>
+  </main>
+
+
+  
+  <footer class="main-footer">
+    <div class="container main-footer__container">
+      <div class="container__footer-form">
+        <h3>newsletter</h3>
+        <p class="footer-form__descr">Keep up to date with news and promotions</p>
+        <form action="#" class="footer-form">							
+          <input class="footer__input" type="email" id="footer-email" placeholder="Enter your e-mail" aria-label="Enter your e-mail" required>
+          <div class="email-error-message"></div>
+
+        <label for="checkbox-footer" class="footer__checkbox-txt">
+          <input type="checkbox" id="checkbox-footer" required>
+          <p class="footer-agree">I agree with the <a href="#" class="footer__terms-txt">terms</a></p>
+        </label>
+        <div class="check-error-message"></div>
+        <button type="submit" class="footer__submit">submit</button>
+        </form>
+      </div>
+
+      <div class="footer-info">
+        <div class="footer__info-links">
+          <div class="footer__info-list">
+            <h3>discover</h3>
+            <ul class="footer__nav-list" role="list">
+              <li><a href="/about.html" class="footer-link">About Us</a></li>
+              <li><a href="/blog.html" class="footer-link">Blog</a></li>
+            </ul>
+          </div>
+          <div class="footer__info-list">
+            <h3>shopping</h3>
+            <ul class="footer__nav-list" role="list">
+              <li><a href="/catalog.html" class="footer-link">Catalog</a></li>
+            </ul>
+          </div>
+          <div class="footer__info-list">
+            <h3>information</h3>
+            <ul class="footer__nav-list" role="list">
+              <li><a href="#" class="footer-link">Terms and Conditions</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__social-links">
+          <h3>follow us</h3>
+          <ul class="footer__social-list" role="list">
+            <li class="footer__social-item"><a href="#" class="icon-facebook"></a></li>
+            <li class="footer__social-item"><a href="#" class="icon-instagram"></a></li>
+            <li class="footer__social-item"><a href="#" class="icon-pinterest-circled"></a></li>
+          </ul>
+        </div>
+      </div>					
+    </div>
+    <p class="footer__copy-txt">© Copyright 2025, Ceramic soul</p>
+  </footer>
+  <script type="module" src="/script.js"></script>	
+</body>
+</html>

@@ -1,0 +1,75 @@
+@use '/sass/base/variables.scss' as *;
+
+.portfolio__header {
+  margin-bottom: 40px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 45px;
+  }
+  @media (min-width: 1200px) {
+    margin-bottom: 80px;
+  }
+}
+
+.portfolio {  
+  .swiper-slide img {
+    width: 100%;
+
+    @media (min-width: 768px) {
+      width: 400px;
+      margin: 0 auto;
+    }    
+  }
+
+.portfolio__container {
+  @media (min-width: 1200px) {
+    position: relative;
+  }
+}
+
+
+.portfolio__nav-arrows {
+  display: none;
+
+  @media (min-width: 1200px) {
+    display: block;
+    z-index: 2;
+    position: absolute;
+    top: 105px;
+    font-size: 21px;
+
+    &--left {
+      left: 3px;
+    }
+    &--right {
+      right: 3px;
+    }
+  }
+}
+
+  .swiper { 
+    @media (min-width: 1200px) {
+      margin: 0 40px;
+    }
+  }
+
+  .swiper-pagination-bullet {
+    background-color: $dark;
+    margin: 0 6px;
+    width: 10px;
+    height: 10px;
+
+    border-radius: 0;
+    opacity: 1;
+    -webkit-tap-hightlight-color: transparent;
+
+    &-active {
+      background-color: $ceramic;
+    }
+  }
+}
+
+.portfolio__slider {
+  padding-bottom: 45px;
+}
+

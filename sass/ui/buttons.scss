@@ -1,0 +1,72 @@
+@use '/sass/base/variables.scss' as *;
+@use '/sass/base/mixins.scss' as *;
+
+.btn-default {
+  @include button;
+
+  display: block;
+  width: 230px;
+  height: 50px;
+
+  padding: 13px;
+  transition: all ease-in 0.3s;
+
+  font-size: 20px;
+
+  @media (min-width: 1920px) {
+    width: 330px;
+  }
+  
+
+  &:hover {
+    background-color: $dark;
+    color: $light;
+  }
+
+  &:active {
+    box-shadow: inset 0 0 10px 1px rgba(0, 0, 0, 0.4);
+    background: rgba(217, 217, 217, 0.1);
+    border: none;
+    color: $dark;
+  }
+}
+
+button[type="submit"] {
+  @include button;  
+  height: 40px;  
+}
+
+.git__submit {
+  width: 220px;
+
+  @media (min-width: 1200px) {
+    &:hover {
+      border-color: $ceramic;
+      color: $ceramic;
+    }
+
+    &:active,
+    &:focus {
+      border: none;
+      outline: 1px solid $ceramic;
+      color: $dark;
+    }
+
+    &:disabled {
+      border: 1px solid $ui-disabled;
+      color: $ui-disabled;
+    }
+  }
+}
+
+.main-footer .footer__submit {
+  width: 90px;
+  border-color: $light;
+  color: $light;
+  margin-bottom: 40px;
+
+  &:disabled {
+    border-color: $ui-disabled;
+    color: $ui-disabled;
+  }
+}

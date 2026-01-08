@@ -1,0 +1,21 @@
+@use '/sass/libs/modern-normalize.min.css';
+@use '/sass/libs/fontello.css';
+@use '/sass/base/basic.scss';
+@use '/sass/base/variables.scss' as *;
+@use '/sass/ui/titles.scss';
+@use '/sass/ui/buttons.scss';
+@use '/sass/base/mixins.scss' as *;
+// @use '/sass/ui/pxtorem.scss' as *;
+
+@use '/sass/blocks/header.scss';
+@use '/sass/blocks/promo.scss';
+@use '/sass/blocks/activities.scss';
+@use '/sass/blocks/git.scss';
+@use '/sass/blocks/portfolio.scss';
+@use '/sass/blocks/footer.scss';
+
+@use '/sass/blocks/catalog.scss';
+@use '/sass/blocks/blog.scss';
+@use '/sass/blocks/about.scss';
+
+

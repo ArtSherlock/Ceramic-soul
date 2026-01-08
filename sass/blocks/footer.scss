@@ -1,0 +1,113 @@
+@use '/sass/base/variables.scss' as *;
+
+.main-footer {
+  background-color: $dark;
+  color: $light;
+  padding-block: 50px;
+
+  @media (min-width: 1920px) {
+    padding-top: 80px;
+  }
+}
+
+.main-footer__container {
+  @media (min-width: 1200px) {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+.footer-form__descr {
+  margin-bottom: 40px;
+}
+
+.footer__input {
+  width: 293px;
+  background-color: inherit;
+  border: none;
+  border-bottom: 1px solid $ua-active;
+  margin-bottom: 20px;
+
+  &::placeholder {
+    color: $ua-active;
+  }
+}
+
+.footer__checkbox-txt {
+  display: block;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 200%;
+  color: $light;
+
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+
+  input {
+    margin-right: 15px;
+  }
+}
+
+.footer__terms-txt {
+  color: #a22dc6;
+}
+
+.footer-agree {
+  display: inline-block;
+}
+
+// ========================== INFO ===========================
+.footer-info {
+  @media (min-width: 768px) {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  @media (min-width: 1200px) {
+    column-gap: 163px;
+
+    a {
+        transition: color 0.3s ease-in-out;
+      }
+      
+    a:hover {
+      color: $ceramic;
+    }
+  }
+
+  @media (min-width: 1920px) {
+    column-gap: 313px;
+  }
+}
+
+.footer__info-links {
+  display: flex;
+  gap: 40px 66px;
+  flex-wrap: wrap;
+
+  margin-bottom: 40px;
+}
+
+.footer__nav-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.footer__social-links {
+  margin-bottom: 40px;
+}
+
+.footer__social-list {
+  display: flex;
+  column-gap: 10px;
+
+  a {
+    font-size: 24px;
+  }
+}
+
+.footer__copy-txt {
+  text-align: center;
+}

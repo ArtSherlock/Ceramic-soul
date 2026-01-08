@@ -1,0 +1,76 @@
+@use '/sass/base/variables.scss' as *;
+
+.activities__container {
+  width: 340px;
+  margin: 0 auto;  
+  row-gap: 40px;
+
+  @media (min-width: 768px) {
+    width: 530px; 
+  }
+
+  @media (min-width: 1200px) {
+    width: 1140px;
+  }
+
+  @media (min-width: 1920px) {
+    width: 1440px;
+  }
+}
+
+.activities__text {
+  color: $dark;
+
+  @media (min-width: 768px) {
+    font-size: 20px;
+  }
+
+  &--pad-l {
+    @media (min-width: 1200px) {
+      padding-right: 108px;
+    }  
+
+    @media (min-width: 1920px) {
+        padding-right: 288px;
+    }
+  }
+
+  &--accent {
+    font-weight: 500;
+    color: $ceramic;
+  }
+}
+
+.activities__img {
+  box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.25);
+  margin: 0 auto 20px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 25px;
+  }
+
+  @media (min-width: 1200px) {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  @media (min-width: 1920px) {
+    margin-bottom: 30px;
+    height: 320px;
+  }
+}
+
+.activities__block {
+  @media (min-width: 1200px) {
+    padding-inline: 10px;  
+    
+    &:nth-child(odd) {
+      width: 40%;
+    }
+
+    &:nth-child(even) {
+      width: 60%;
+    }
+  }
+}

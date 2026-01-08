@@ -1,0 +1,28 @@
+@use '/sass/base/variables.scss' as *;
+
+@mixin title {
+  font-weight: 500;
+  text-transform: uppercase;
+  text-align: center;
+  color: $dark;
+}
+
+@mixin button {
+  border: 1px solid $dark;
+  border-radius: 2px;
+  padding: 2px 10px;
+
+  text-transform: uppercase;
+  text-align: center;
+  color: $dark;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+@mixin angle-decoration {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  background-color: $dark;
+}

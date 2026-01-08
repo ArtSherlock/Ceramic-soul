@@ -1,0 +1,156 @@
+@use '/sass/base/variables.scss' as *;
+
+header {
+  position: relative;
+  padding-top: 50px;
+  
+  @media (min-width: 768px) {
+    margin-bottom: 50px;
+  }
+
+  @media (min-width: 1920px) {
+    padding-top: 40px;
+    margin-bottom: 80px;
+  }
+}
+
+.header__mob-menu {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  left: -100vw;
+  top: 0;
+  z-index: 10;
+  transition: transform 0.3s;
+
+  &__active {
+    transform: translateX(100%);
+  }
+
+  background-color: $light;
+
+  font-size: 20px;
+  text-transform: uppercase;
+  color: $dark;
+
+  padding: 50px 24px;
+
+  li:not(:last-child) {
+    margin-bottom: 25px;
+  }
+
+  &__close {
+    position: relative;
+    width: 16px;
+    height: 16px;
+    margin-bottom: 50px;
+    margin-left: -16px;
+  }
+
+  .close-line {
+    width: 20px;
+    height: 1px;
+    background-color: $dark;
+
+    position: absolute;
+    top: 50%;
+    left: 0;
+
+    &:first-child {
+      transform: translateY(-50%) rotate(45deg);
+    }
+
+    &:last-child {
+      transform: translateY(-50%) rotate(-45deg);
+    }
+  }
+
+  @media (min-width: 768px) {
+    display: none;
+  }
+}
+
+.header__img {
+  display: none;
+
+  @media (min-width: 1200px) {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0px;
+
+    width: clamp(450px, 37.5vw, 640px);
+    height: 633px;
+    object-fit: cover;
+  }
+
+  @media (min-width: 1920px) {
+    height: 900px;
+   }
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.burger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  width: 20px;
+  height: 20px;
+  margin-right: 35px;
+
+  &__line {
+    border: 1px solid $dark;
+  }
+
+  @media (min-width: 768px) {
+    visibility: hidden;
+  }
+}
+
+.header__nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ 
+  &-list {
+    display: none;
+
+    @media (min-width: 768px) {
+      display: flex;
+      gap: 30px;
+      margin-top: 20px;
+    
+      text-transform: uppercase;
+      font-size: 20px;
+    }
+
+    @media (min-width: 1920px) {
+      margin-top: 36px;
+      gap: 60px;
+    }    
+  }  
+}
+
+.header__logo {
+  display: block;
+  width: 100px;
+
+  @media (min-width: 1920px) {
+    width: 150px;
+  }
+}
+
+.header__icons {
+  display: flex;
+  gap: 15px;
+
+  a {
+    font-size: 20px;
+    color: $dark;
+  }
+}

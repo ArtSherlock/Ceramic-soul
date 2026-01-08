@@ -1,0 +1,69 @@
+@use '/sass/base/variables.scss' as *;
+
+h1,
+h2,
+h3,
+h4,
+h5,
+figure,
+p,
+ol,
+ul {
+  margin: 0;
+}
+
+ol[role="list"],
+ul[role="list"] {
+  list-style: none;
+  padding-inline: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}
+
+html {
+  font-family: "Barlow", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: $light;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  padding-inline: 10px;
+
+  @media (min-width: 768px) {
+    padding-inline: 0;
+    width: 720px;
+    margin: 0 auto;
+  }
+
+  @media (min-width: 1200px) {
+    width: 1140px;
+  }
+
+  @media (min-width: 1920px) {
+    width: 1440px;
+  }
+}
+
+main section {
+  margin: 0 0 60px;
+}
